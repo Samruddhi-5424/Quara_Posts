@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show Route</title>
+    <link rel="stylesheet" href="/style.css"> 
+<body>
+    <!-- patch route -->
+    <% if (post) { %>
+    <h2>Here is your post in detail</h2>
+    <p>Post id : <%= post.id %></p>
+    <div class="post">
+        <h3 class="user">@<%= post.username %></h3>
+        <h4><%= post.content %></h4>
+    </div>
+<% } else { %>
+    <h2>No post found</h2>
+<% } %>
+
+</body>
+</html>
